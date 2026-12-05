@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Confirmation &amp; Tracking — VERANIYA MOBILE STORE</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed": "#131b2e",
+            "on-primary": "#ffffff",
+            "on-secondary": "#ffffff",
+            "on-background": "#191c1e",
+            "inverse-surface": "#2d3133",
+            "on-secondary-container": "#5c647a",
+            "on-error": "#ffffff",
+            "on-primary-container": "#cad3ff",
+            "surface": "#f7f9fb",
+            "primary-fixed": "#dce1ff",
+            "on-tertiary-fixed-variant": "#832700",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#390c00",
+            "primary-fixed-dim": "#b7c4ff",
+            "outline": "#747686",
+            "surface-container-low": "#f2f4f6",
+            "surface-dim": "#d8dadc",
+            "outline-variant": "#c4c5d7",
+            "on-tertiary-container": "#ffc9b7",
+            "on-surface-variant": "#434655",
+            "secondary-fixed-dim": "#bec6e0",
+            "tertiary-fixed-dim": "#ffb59c",
+            "primary-container": "#1d4ed8",
+            "tertiary-container": "#a73400",
+            "inverse-primary": "#b7c4ff",
+            "on-error-container": "#93000a",
+            "tertiary": "#7f2500",
+            "on-primary-fixed-variant": "#0039b5",
+            "surface-bright": "#f7f9fb",
+            "on-primary-fixed": "#001551",
+            "surface-tint": "#2151da",
+            "secondary-fixed": "#dae2fd",
+            "surface-container": "#eceef0",
+            "primary": "#0037b0",
+            "on-surface": "#191c1e",
+            "on-tertiary": "#ffffff",
+            "background": "#f7f9fb",
+            "on-secondary-fixed-variant": "#3f465c",
+            "error-container": "#ffdad6",
+            "secondary": "#565e74",
+            "inverse-on-surface": "#eff1f3",
+            "surface-container-highest": "#e0e3e5",
+            "surface-variant": "#e0e3e5",
+            "tertiary-fixed": "#ffdbcf",
+            "error": "#ba1a1a",
+            "surface-container-high": "#e6e8ea",
+            "secondary-container": "#dae2fd"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "space-lg": "1.5rem",
+            "margin": "1.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "title-md": ["Inter"],
+            "headline-lg-mobile": ["Outfit"],
+            "headline-lg": ["Outfit"],
+            "body-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "label-md": ["Inter"],
+            "display-lg-mobile": ["Outfit"],
+            "body-lg": ["Inter"],
+            "label-sm": ["Inter"],
+            "display-lg": ["Outfit"],
+            "headline-md": ["Outfit"],
+            "title-lg": ["Inter"],
+            "headline-sm": ["Outfit"],
+            "label-lg": ["Inter"]
+          },
+          "fontSize": {
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .editorial-card {
+      box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+      transition: box-shadow 0.25s ease, transform 0.25s ease;
+    }
+    .editorial-card:hover {
+      box-shadow: 0 12px 28px -4px rgba(15, 23, 42, 0.09);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen pb-24 md:pb-12">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest/95 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center w-full px-4 md:px-8 max-w-7xl mx-auto h-16">
+<!-- Leading Icon -->
+<button aria-label="Search" class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined">search</span>
+</button>
+<!-- Brand Headline -->
+<a class="font-headline-md text-headline-md font-bold tracking-tight text-primary" href="#">
+        VERANIYA
+      </a>
+<!-- Desktop Navigation Cluster (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Catalogue</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Cart</a>
+<a class="font-label-lg text-label-lg text-primary font-bold" href="#">Orders</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Support</a>
+</nav>
+<!-- Trailing Icon -->
+<button aria-label="Shopping Bag" class="relative p-2 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-7xl mx-auto px-4 md:px-8 pt-6 md:pt-8 space-y-6">
+<!-- Royal-Blue Success Header -->
+<section class="relative overflow-hidden rounded-xl bg-primary-container text-on-primary p-6 md:p-8 shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-on-primary/15 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-[28px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="space-y-1.5">
+<p class="font-label-sm text-label-sm uppercase text-on-primary-container tracking-wider">Order Confirmed</p>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary">
+              Thank you for your order
+            </h1>
+<p class="font-body-md text-body-md text-on-primary-container">
+              Order Number: <span class="font-semibold text-on-primary tabular-nums">VRN-2026-8492</span>
+</p>
+</div>
+</div>
+<!-- Payment Status Badge (Never marked paid without verification) -->
+<div class="flex flex-col items-start md:items-end gap-2">
+<span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+            Payment Status: Pending Verification
+          </span>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+            Placed on 24 Oct 2026, 02:14 PM
+          </p>
+</div>
+</div>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Left Column: 4-Step Order Timeline & Actions (7 cols on desktop) -->
+<div class="lg:col-span-7 space-y-6">
+<!-- 4-Step Order Timeline Card -->
+<section class="editorial-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-6 space-y-6">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-4 border-b border-outline-variant/50">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Order Tracking</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Real-time fulfillment status</p>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-fixed text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+              Expected Delivery: 2 Working Days
+            </div>
+</div>
+<!-- Visual 4-Step Timeline -->
+<div class="relative py-2">
+<!-- Desktop Horizontal Timeline -->
+<div class="hidden sm:grid grid-cols-4 gap-4 relative">
+<!-- Connector Line -->
+<div class="absolute top-5 left-[12.5%] right-[12.5%] h-0.5 bg-outline-variant/50 z-0">
+<div class="h-full w-1/3 bg-primary-container rounded-full"></div>
+</div>
+<!-- Step 1: Order Placed (Active/Completed) -->
+<div class="relative z-10 flex flex-col items-center text-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Order Placed</p>
+<p class="font-body-sm text-body-sm text-primary font-medium">Completed</p>
+</div>
+</div>
+<!-- Step 2: Confirmed (Current) -->
+<div class="relative z-10 flex flex-col items-center text-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-primary border-2 border-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Confirmed</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Awaiting verification</p>
+</div>
+</div>
+<!-- Step 3: Dispatched -->
+<div class="relative z-10 flex flex-col items-center text-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface-variant">Dispatched</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pending</p>
+</div>
+</div>
+<!-- Step 4: Delivered -->
+<div class="relative z-10 flex flex-col items-center text-center gap-2.5">
+<div class="w-10 h-10 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">inventory_2</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface-variant">Delivered</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pending</p>
+</div>
+</div>
+</div>
+<!-- Mobile Vertical Timeline -->
+<div class="sm:hidden space-y-5 relative pl-2">
+<div class="flex items-start gap-4">
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="w-0.5 h-8 bg-primary-container mt-1"></div>
+</div>
+<div class="pt-0.5">
+<p class="font-title-md text-title-md text-on-surface">Order Placed</p>
+<p class="font-body-sm text-body-sm text-primary font-medium">Completed • 02:14 PM</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-primary border-2 border-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div class="w-0.5 h-8 bg-outline-variant/60 mt-1"></div>
+</div>
+<div class="pt-0.5">
+<p class="font-title-md text-title-md text-on-surface">Confirmed</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Awaiting payment verification</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</div>
+<div class="w-0.5 h-8 bg-outline-variant/60 mt-1"></div>
+</div>
+<div class="pt-0.5">
+<p class="font-title-md text-title-md text-on-surface-variant">Dispatched</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Insured courier</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</div>
+</div>
+<div class="pt-0.5">
+<p class="font-title-md text-title-md text-on-surface-variant">Delivered</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Expected within 2 working days</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Cancel Order Card -->
+<section class="editorial-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4" id="cancel-section">
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-on-surface">Need to change your mind?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Free cancellation within 2 hours of placement
+            </p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 px-6 py-2.5 min-h-[44px] rounded-full bg-surface-container-lowest border border-outline-variant text-error font-label-lg text-label-lg hover:bg-error-container/40 active:scale-95 transition-all duration-200" id="cancel-order-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+            Cancel Order
+          </button>
+</section>
+</div>
+<!-- Right Column: Order Summary & Delivery Details (5 cols on desktop) -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Ordered Device Card -->
+<section class="editorial-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-6 space-y-5">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Order Summary</h2>
+<span class="font-label-sm text-label-sm uppercase px-2.5 py-1 rounded-full bg-primary-fixed text-primary">
+              PTA Approved
+            </span>
+</div>
+<!-- Device Item -->
+<div class="flex items-center gap-4 pb-5 border-b border-outline-variant/50">
+<div class="w-20 h-24 rounded-lg bg-surface-container-low flex-shrink-0 overflow-hidden flex items-center justify-center p-2">
+<img alt="iPhone 16 Pro Max" class="w-full h-full object-contain" data-alt="A sleek flagship titanium smartphone photographed from a three-quarter angle on a pure alabaster studio surface. Soft, diffused gallery lighting highlights the brushed metallic frame and triple-lens camera array. Minimalist luxury ecommerce aesthetic with crisp shadows and a clean light-mode background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB81SXYYfE3Rw1LZVhavaqXMgpGRyz8XEOX6j80Vyi07tkbDWQPanom-WgH-XUvbTynNFuhu-UwzCQvqBILFw4c0ASPT5QaNRGSrEbibRqlwkj9baKHkkTAAzrYqduxdw4lXC8_KE9huLWVF_JivXnAWiWMq3sBg5-OIgk7f7kK7HhvrzvSHh8IYaNY3LNfiuFusd1JnCO9vQBuQkj6dXcabbcKgXthfZSUEhp-nNUR"/>
+</div>
+<div class="flex-1 min-w-0 space-y-1">
+<p class="font-label-sm text-label-sm uppercase text-on-surface-variant">APPLE</p>
+<h3 class="font-title-md text-title-md text-on-surface truncate">iPhone 16 Pro Max</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">256GB • Desert Titanium • Official Warranty</p>
+<p class="font-title-lg text-title-lg text-on-surface tabular-nums pt-1">PKR 524,999</p>
+</div>
+</div>
+<!-- Price Breakdown -->
+<div class="space-y-3 text-body-md">
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Subtotal (1 item)</span>
+<span class="text-on-surface font-medium tabular-nums">PKR 524,999</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-on-surface-variant">Insured Express Delivery</span>
+<span class="text-primary font-medium">Complimentary</span>
+</div>
+<div class="pt-3 border-t border-outline-variant/50 flex justify-between items-center">
+<span class="font-title-md text-title-md text-on-surface">Total</span>
+<span class="font-title-lg text-title-lg text-primary tabular-nums">PKR 524,999</span>
+</div>
+</div>
+</section>
+<!-- Shipping & Verification Info -->
+<section class="editorial-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-6 space-y-4">
+<h3 class="font-title-md text-title-md text-on-surface">Delivery &amp; Payment</h3>
+<div class="space-y-3 font-body-sm text-body-sm">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] mt-0.5">location_on</span>
+<div>
+<p class="font-medium text-on-surface">Gulberg III, Lahore</p>
+<p class="text-on-surface-variant">House 42-B, Main Boulevard, Punjab</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] mt-0.5">account_balance</span>
+<div>
+<p class="font-medium text-on-surface">Bank Transfer (IBFT)</p>
+<p class="text-on-surface-variant">Awaiting manual verification by our finance team</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Cancellation Confirmation Modal (Hidden by default) -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-background/40 backdrop-blur-sm p-4" id="cancel-modal">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant max-w-md w-full p-6 space-y-5 shadow-lg">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-error-container text-error flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cancel Order VRN-2026-8492?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            You are eligible for free cancellation within 2 hours of placement. This action cannot be undone.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3 pt-2">
+<button class="px-5 py-2.5 min-h-[44px] rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low transition-colors" id="keep-order-btn" type="button">
+          Keep Order
+        </button>
+<button class="px-5 py-2.5 min-h-[44px] rounded-full bg-error text-on-error font-label-lg text-label-lg hover:opacity-90 transition-opacity" id="confirm-cancel-btn" type="button">
+          Confirm Cancellation
+        </button>
+</div>
+</div>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav aria-label="Bottom Navigation" class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container-lowest/95 backdrop-blur-md shadow-sm">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[22px]">grid_view</span>
+<span class="font-label-sm text-label-sm mt-0.5">Catalogue</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-primary-fixed text-primary rounded-full px-3 py-1 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-label-sm text-label-sm mt-0.5 font-bold">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[22px]">support_agent</span>
+<span class="font-label-sm text-label-sm mt-0.5">Support</span>
+</a>
+</nav>
+<script>
+    const cancelBtn = document.getElementById('cancel-order-btn');
+    const cancelModal = document.getElementById('cancel-modal');
+    const keepBtn = document.getElementById('keep-order-btn');
+    const confirmCancelBtn = document.getElementById('confirm-cancel-btn');
+    const cancelSection = document.getElementById('cancel-section');
+
+    cancelBtn?.addEventListener('click', () => {
+      cancelModal.classList.remove('hidden');
+      cancelModal.classList.add('flex');
+    });
+
+    keepBtn?.addEventListener('click', () => {
+      cancelModal.classList.add('hidden');
+      cancelModal.classList.remove('flex');
+    });
+
+    confirmCancelBtn?.addEventListener('click', () => {
+      cancelModal.classList.add('hidden');
+      cancelModal.classList.remove('flex');
+      cancelSection.innerHTML = `
+        <div class="flex items-center gap-3 text-error">
+          <span class="material-symbols-outlined">cancel</span>
+          <div>
+            <p class="font-title-md text-title-md">Order VRN-2026-8492 Cancelled</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">Your cancellation request has been processed with zero charges.</p>
+          </div>
+        </div>
+      `;
+    });
+  </script>
+</body></html>
