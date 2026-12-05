@@ -3,10 +3,10 @@
 <html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Device Catalogue — VERANIYA MOBILE STORE</title>
+<title>VERANIYA MOBILE STORE — Product Catalogue &amp; Search</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -16,53 +16,53 @@
       theme: {
         extend: {
           "colors": {
-            "surface-variant": "#e0e3e5",
-            "surface": "#f7f9fb",
-            "tertiary-container": "#a73400",
-            "on-background": "#191c1e",
+            "on-secondary-fixed": "#131b2e",
+            "on-primary": "#ffffff",
             "on-secondary": "#ffffff",
-            "tertiary": "#7f2500",
+            "on-background": "#191c1e",
+            "inverse-surface": "#2d3133",
+            "on-secondary-container": "#5c647a",
+            "on-error": "#ffffff",
+            "on-primary-container": "#cad3ff",
+            "surface": "#f7f9fb",
+            "primary-fixed": "#dce1ff",
+            "on-tertiary-fixed-variant": "#832700",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-fixed": "#390c00",
+            "primary-fixed-dim": "#b7c4ff",
             "outline": "#747686",
             "surface-container-low": "#f2f4f6",
-            "on-secondary-container": "#5c647a",
-            "tertiary-fixed-dim": "#ffb59c",
-            "surface-bright": "#f7f9fb",
-            "on-tertiary-fixed": "#390c00",
-            "primary-fixed": "#dce1ff",
-            "on-surface": "#191c1e",
-            "primary-fixed-dim": "#b7c4ff",
-            "primary": "#0037b0",
+            "surface-dim": "#d8dadc",
+            "outline-variant": "#c4c5d7",
             "on-tertiary-container": "#ffc9b7",
-            "error-container": "#ffdad6",
-            "primary-container": "#1d4ed8",
-            "on-primary-fixed": "#001551",
-            "on-primary": "#ffffff",
-            "on-error": "#ffffff",
-            "background": "#f7f9fb",
-            "on-secondary-fixed": "#131b2e",
+            "on-surface-variant": "#434655",
             "secondary-fixed-dim": "#bec6e0",
-            "surface-tint": "#2151da",
-            "surface-container-highest": "#e0e3e5",
-            "surface-container-high": "#e6e8ea",
+            "tertiary-fixed-dim": "#ffb59c",
+            "primary-container": "#1d4ed8",
+            "tertiary-container": "#a73400",
+            "inverse-primary": "#b7c4ff",
             "on-error-container": "#93000a",
-            "secondary": "#565e74",
-            "on-tertiary-fixed-variant": "#832700",
-            "inverse-on-surface": "#eff1f3",
+            "tertiary": "#7f2500",
             "on-primary-fixed-variant": "#0039b5",
-            "inverse-surface": "#2d3133",
-            "on-tertiary": "#ffffff",
+            "surface-bright": "#f7f9fb",
+            "on-primary-fixed": "#001551",
+            "surface-tint": "#2151da",
             "secondary-fixed": "#dae2fd",
             "surface-container": "#eceef0",
-            "inverse-primary": "#b7c4ff",
-            "outline-variant": "#c4c5d7",
-            "tertiary-fixed": "#ffdbcf",
+            "primary": "#0037b0",
+            "on-surface": "#191c1e",
+            "on-tertiary": "#ffffff",
+            "background": "#f7f9fb",
             "on-secondary-fixed-variant": "#3f465c",
-            "on-surface-variant": "#434655",
-            "secondary-container": "#dae2fd",
-            "surface-dim": "#d8dadc",
+            "error-container": "#ffdad6",
+            "secondary": "#565e74",
+            "inverse-on-surface": "#eff1f3",
+            "surface-container-highest": "#e0e3e5",
+            "surface-variant": "#e0e3e5",
+            "tertiary-fixed": "#ffdbcf",
             "error": "#ba1a1a",
-            "surface-container-lowest": "#ffffff",
-            "on-primary-container": "#cad3ff"
+            "surface-container-high": "#e6e8ea",
+            "secondary-container": "#dae2fd"
           },
           "borderRadius": {
             "DEFAULT": "0.25rem",
@@ -71,425 +71,335 @@
             "full": "9999px"
           },
           "spacing": {
-            "space-lg": "1.5rem",
-            "space-sm": "0.5rem",
-            "margin": "1.5rem",
-            "gutter": "1rem",
             "space-xl": "2rem",
+            "space-sm": "0.5rem",
             "space-xs": "0.25rem",
+            "gutter": "1rem",
+            "space-lg": "1.5rem",
+            "margin": "1.5rem",
             "space-md": "1rem"
           },
           "fontFamily": {
-            "headline-sm": ["Outfit"],
             "title-md": ["Inter"],
-            "body-lg": ["Inter"],
-            "title-lg": ["Inter"],
-            "display-lg-mobile": ["Outfit"],
-            "display-lg": ["Outfit"],
-            "label-lg": ["Inter"],
-            "body-sm": ["Inter"],
-            "headline-md": ["Outfit"],
-            "label-md": ["Inter"],
             "headline-lg-mobile": ["Outfit"],
             "headline-lg": ["Outfit"],
+            "body-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "label-md": ["Inter"],
+            "display-lg-mobile": ["Outfit"],
+            "body-lg": ["Inter"],
             "label-sm": ["Inter"],
-            "body-md": ["Inter"]
+            "display-lg": ["Outfit"],
+            "headline-md": ["Outfit"],
+            "title-lg": ["Inter"],
+            "headline-sm": ["Outfit"],
+            "label-lg": ["Inter"]
           },
           "fontSize": {
-            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
             "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
-            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
-            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
-            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
-            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
-            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
-            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
             "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
             "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
             "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" }],
-            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }]
           }
         }
       }
     }
   </script>
 <style>
-    .material-symbols-outlined {
-      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
     }
-    .watermark-text {
-      user-select: none;
-      pointer-events: none;
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
     }
   </style>
-</head>
-<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col relative overflow-x-hidden">
-<!-- Subtle Background Watermark -->
-<div aria-hidden="true" class="watermark-text fixed inset-0 flex items-center justify-center overflow-hidden z-0 opacity-[0.025]">
-<span class="font-display-lg text-[18vw] font-bold tracking-widest text-primary whitespace-nowrap -rotate-12">VERANIYA</span>
-</div>
-<!-- TopNavBar -->
-<header class="sticky top-0 w-full z-50 bg-surface-container-lowest/95 dark:bg-inverse-surface/95 backdrop-blur-md border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none">
-<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-8 h-20">
-<a class="font-headline-md text-headline-md tracking-tight text-primary dark:text-inverse-primary font-bold" href="#">VERANIYA</a>
-<nav aria-label="Main Navigation" class="hidden md:flex items-center gap-8">
-<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Home</a>
-<a aria-current="page" class="text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary pb-1 font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Catalogue</a>
-<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Orders</a>
-<a class="text-on-surface-variant dark:text-surface-variant font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:scale-95 transition-transform duration-150" href="#">Support</a>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen pb-24 md:pb-12">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-lowest/95 dark:bg-inverse-surface/95 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-4 md:px-8 max-w-7xl mx-auto h-16">
+<button aria-label="Search" class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200 md:hidden" onclick="document.getElementById('catalogue-search').focus()" type="button">
+<span class="material-symbols-outlined">search</span>
+</button>
+<a class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-inverse-primary" href="#">VERANIYA</a>
+<!-- Desktop Navigation Cluster -->
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-lg text-label-lg text-primary dark:text-inverse-primary font-bold" href="#">Catalogue</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors" href="#">Cart</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors" href="#">Orders</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors" href="#">Support</a>
 </nav>
-<div class="flex items-center gap-4">
-<button aria-label="Search" class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-200 active:scale-95" onclick="document.getElementById('catalogue-search').focus()" type="button">
-<span class="material-symbols-outlined" data-icon="search">search</span>
-</button>
-<button aria-label="Account" class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-200 active:scale-95" type="button">
-<span class="material-symbols-outlined" data-icon="person">person</span>
-</button>
-<button aria-label="Shopping Bag" class="relative p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors duration-200 active:scale-95" type="button">
-<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
-<span class="absolute top-1 right-1 w-4 h-4 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center justify-center" id="bag-count">2</span>
+<div class="flex items-center gap-2">
+<button aria-label="Shopping Bag" class="relative p-2 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary-container"></span>
 </button>
 </div>
 </div>
 </header>
-<!-- Main Content -->
-<main class="relative z-10 flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
-<!-- Page Header -->
-<section class="mb-8 lg:mb-10">
-<p class="font-label-sm text-label-sm text-primary tracking-widest mb-2">CURATED FLAGSHIPS</p>
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<main class="max-w-7xl mx-auto px-4 md:px-8 pt-5 space-y-6">
+<!-- Page Title & Search Bar -->
+<section class="space-y-4">
+<div class="flex items-end justify-between">
 <div>
-<h1 class="font-headline-lg text-headline-lg text-on-surface">Device Catalogue</h1>
-<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-2xl">
-            Authenticated flagship smartphones sourced with official manufacturer warranties and verified PTA compliance.
-          </p>
+<p class="font-label-sm text-label-sm text-primary uppercase">Curated Flagships</p>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">Device Catalogue</h1>
 </div>
-<div class="font-body-sm text-body-sm text-on-surface-variant tabular-nums">
-          Showing <span class="font-label-lg text-label-lg text-on-surface" id="results-count">8</span> flagship devices
-        </div>
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline-flex items-center gap-1 bg-primary-fixed text-primary px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+          PTA Approved &amp; Official Warranty
+        </span>
+</div>
+<!-- Top Search Bar with Filter Icon -->
+<div class="flex items-center gap-3">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px] pointer-events-none">search</span>
+<input class="w-full h-11 pl-11 pr-4 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md focus:outline-none focus:border-primary-container focus:ring-4 focus:ring-primary-container/15 transition-all" id="catalogue-search" placeholder="Search iPhone 16 Pro, Galaxy S25, Pixel 9..." type="search"/>
+</div>
+<button aria-label="Filter devices" class="h-11 px-3.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-on-surface hover:border-primary-container hover:text-primary active:scale-95 transition-all duration-200 flex items-center justify-center gap-2 shrink-0 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+<span class="hidden sm:inline font-label-lg text-label-lg">Filter</span>
+</button>
+</div>
+<!-- Horizontal Scrollable Brand / Category Pills -->
+<div aria-label="Brand and Category Filters" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-1" role="tablist">
+<button class="category-pill shrink-0 h-9 px-4 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg active:scale-95 transition-all duration-200 shadow-sm" data-category="All" type="button">
+          All
+        </button>
+<button class="category-pill shrink-0 h-9 px-4 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary font-label-lg text-label-lg active:scale-95 transition-all duration-200" data-category="Apple" type="button">
+          Apple
+        </button>
+<button class="category-pill shrink-0 h-9 px-4 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary font-label-lg text-label-lg active:scale-95 transition-all duration-200" data-category="Samsung" type="button">
+          Samsung
+        </button>
+<button class="category-pill shrink-0 h-9 px-4 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary font-label-lg text-label-lg active:scale-95 transition-all duration-200" data-category="Google" type="button">
+          Google
+        </button>
+<button class="category-pill shrink-0 h-9 px-4 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary font-label-lg text-label-lg active:scale-95 transition-all duration-200" data-category="Flagships" type="button">
+          Flagships
+        </button>
+<button class="category-pill shrink-0 h-9 px-4 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary font-label-lg text-label-lg active:scale-95 transition-all duration-200" data-category="Accessories" type="button">
+          Accessories
+        </button>
 </div>
 </section>
-<!-- Search, Brand Filters & Sort Bar -->
-<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 sm:p-5 shadow-sm mb-10">
-<div class="flex flex-col gap-4">
-<!-- Wide Search Bar -->
-<div class="relative w-full">
-<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
-<input class="w-full h-12 pl-12 pr-4 rounded-lg bg-surface border border-outline-variant font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-fixed transition-all" id="catalogue-search" placeholder="Search iPhone 16 Pro, Galaxy S25..." type="text"/>
+<!-- Results Count -->
+<div class="flex items-center justify-between">
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="results-count">Showing 8 curated devices</p>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sort: Featured</span>
 </div>
-<!-- Brand Filter Pills & Sort Dropdown -->
-<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
-<div aria-label="Brand Filter" class="flex flex-wrap items-center gap-2" role="group">
-<button class="brand-pill px-5 py-2 rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary transition-all duration-200 active:scale-95" data-brand="All" type="button">
-              All
-            </button>
-<button class="brand-pill px-5 py-2 rounded-full font-label-lg text-label-lg bg-surface-container-low text-on-surface border border-outline-variant hover:border-primary transition-all duration-200 active:scale-95" data-brand="Apple" type="button">
-              Apple
-            </button>
-<button class="brand-pill px-5 py-2 rounded-full font-label-lg text-label-lg bg-surface-container-low text-on-surface border border-outline-variant hover:border-primary transition-all duration-200 active:scale-95" data-brand="Samsung" type="button">
-              Samsung
-            </button>
-<button class="brand-pill px-5 py-2 rounded-full font-label-lg text-label-lg bg-surface-container-low text-on-surface border border-outline-variant hover:border-primary transition-all duration-200 active:scale-95" data-brand="Google" type="button">
-              Google
-            </button>
+<!-- 2-Column Smartphone Product Grid -->
+<section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6" id="product-grid">
+<!-- Card 1 -->
+<article class="product-card group bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-3 md:p-4 shadow-[0_4px_20px_-2px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_-4px_rgba(15,23,42,0.09)] hover:border-outline-variant transition-all duration-300 flex flex-col" data-brand="Apple" data-category="Apple Flagships" data-name="iPhone 16 Pro Max">
+<div class="relative aspect-[4/5] w-full rounded-lg bg-surface-container-low overflow-hidden mb-3 flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Studio product photography of an Apple iPhone 16 Pro Max in natural titanium finish, floating at a subtle three-quarter angle against a pristine alabaster white background with soft diffused gallery lighting, crisp reflections, and a minimal luxury ecommerce aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_cpyBbw7t3kaFDPUWpuwaETKNApvzJ09s-EHRglOLgwFM4sPtaWJjZ9xzLlzgOXBPF7KiPsJvHyAkg96iSkN4dRF3Md-yYPKkwJR3KIQ2MDgj4biJrSLNfgx_HgiOj5ymNDuvQjVW24Sr4thuckPZmQmvT44SJ4vgfyK2C-ijrGw0pWCafAODsL6yZSkKGtb9RVAnXzGMQu75iHWDWR8G0Axt5EpaavHAOm6y0kCu"/>
+<span class="absolute top-2 left-2 bg-primary-fixed text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">PTA Approved</span>
 </div>
-<div class="flex items-center gap-3 self-start sm:self-auto">
-<label class="font-label-md text-label-md text-on-surface-variant whitespace-nowrap" for="sort-select">Sort by</label>
-<select class="h-10 pl-3 pr-8 rounded-lg bg-surface-container-lowest border border-outline-variant font-label-lg text-label-lg text-on-surface focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-fixed" id="sort-select">
-<option value="featured">Featured</option>
-<option value="price-asc">Price: Low to High</option>
-<option value="price-desc">Price: High to Low</option>
-<option value="newest">Newest Arrivals</option>
-</select>
-</div>
-</div>
-</div>
-</section>
-<!-- 4-Column Responsive Product Grid -->
-<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="product-grid">
-<!-- Card 1: iPhone 16 Pro Max -->
-<article class="product-card group bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-brand="Apple" data-name="iPhone 16 Pro Max" data-newest="1" data-price="524999">
+<div class="flex flex-col flex-1 justify-between space-y-2">
 <div>
-<div class="relative bg-surface-container-low rounded-lg aspect-square overflow-hidden mb-4 flex items-center justify-center p-4">
-<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="Studio product photography of an iPhone 16 Pro Max in natural titanium finish, standing upright at a slight three-quarter angle on a pristine alabaster white pedestal. Soft, diffused high-key gallery lighting highlights the brushed titanium frame and triple-lens camera array. Minimalist luxury ecommerce aesthetic with crisp shadows and clean white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABHxzBfG3JEspvYgl7pkWo9LomG7p6_1KMo4lPOX6BDC_X9pfHSH3lxZ7LYiqa7CUWIPY2k87dwTP_dRL8JKUUjhV34HUYvY7IUmvxoeuY4OqU7I-LxwKaW9BeKmXY8zQrBH86xsfeCMFzDLUGaQGXUGHY-ZAL3kx5t5ykFvWi5SFEUQLAGcpf-WXT0dBmgWKxz6Bkpyi6wOc1fuHkL9BF1z0Zaobl15fG9YR-mbe2"/>
-<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">PTA Approved</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Apple</p>
+<h2 class="font-title-md text-title-md text-on-surface line-clamp-1">iPhone 16 Pro Max</h2>
+<span class="inline-block mt-1.5 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">256GB / 8GB RAM</span>
 </div>
-<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider mb-1">APPLE</p>
-<h2 class="font-title-md text-title-md text-on-surface mb-2">iPhone 16 Pro Max</h2>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">256GB</span>
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">8GB RAM</span>
-</div>
-</div>
-<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
-<span class="font-title-lg text-title-lg text-on-surface tabular-nums">PKR 524,999</span>
-<button class="add-to-bag px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" type="button">
-            Add
-          </button>
+<p class="font-title-lg text-title-lg text-primary font-bold tabular-nums pt-1">PKR 514,999</p>
 </div>
 </article>
-<!-- Card 2: Samsung Galaxy S25 Ultra -->
-<article class="product-card group bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-brand="Samsung" data-name="Samsung Galaxy S25 Ultra" data-newest="1" data-price="459999">
+<!-- Card 2 -->
+<article class="product-card group bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-3 md:p-4 shadow-[0_4px_20px_-2px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_-4px_rgba(15,23,42,0.09)] hover:border-outline-variant transition-all duration-300 flex flex-col" data-brand="Samsung" data-category="Samsung Flagships" data-name="Galaxy S25 Ultra">
+<div class="relative aspect-[4/5] w-full rounded-lg bg-surface-container-low overflow-hidden mb-3 flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist editorial product shot of a Samsung Galaxy S25 Ultra smartphone in titanium silver-blue with its S Pen resting beside it on a clean alabaster white pedestal, illuminated by soft royal-tinted studio lighting for a luxury tech storefront." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcaJqdFO2oF15SjYx-nzI45t6wOta4QlbM54cFXLS9CT2D5NmPxpcCmPHL1TPS5EMIzsFQ94EmiYoOeev255xsdVXItdqdPfFRa7kaoxaRpk7mu5D_0XFRfLtTD72AZ3-Uc36Eqyd2BTm05wZ7Ev4YUVWrO7_IgjnzGqsNOTfz7saen-oYd1VoA1jlvBjjqxGHgZPhA-_aKHXQ9g3ize5QGLLYTlWxsyxgGLzz2Ykv"/>
+<span class="absolute top-2 left-2 bg-primary-fixed text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">Official Warranty</span>
+</div>
+<div class="flex flex-col flex-1 justify-between space-y-2">
 <div>
-<div class="relative bg-surface-container-low rounded-lg aspect-square overflow-hidden mb-4 flex items-center justify-center p-4">
-<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="High-resolution studio product photograph of a Samsung Galaxy S25 Ultra in titanium silver-blue with its S Pen resting beside it on a clean alabaster surface. Bright, even editorial lighting emphasizes the sharp rectangular silhouette and quad camera rings. Minimalist luxury smartphone showcase with subtle royal blue reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNyguu9XOIZvtkx7Dl1yxO9GflpHSatv9_YaLzxOH-nBeWmUbXOXyAe3EmBi3HRHnq44lgk_vY4lQhiuZIeMLGBG1nj4KrMDzOrHX0DnHetaXT_Nbbzf293wRauFv9MpLEqblaqn0lbzJXTF0ISo3NKTL4W9XYczMuMbBnQiyXKeIFG3WF4P5pzaQR3vw0vtUmJtw73yXZ82Rl4xuY4BXIXKfz3XHzYk_eU0uv0vNw"/>
-<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">New Arrival</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Samsung</p>
+<h2 class="font-title-md text-title-md text-on-surface line-clamp-1">Galaxy S25 Ultra</h2>
+<span class="inline-block mt-1.5 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">512GB / 12GB RAM</span>
 </div>
-<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider mb-1">SAMSUNG</p>
-<h2 class="font-title-md text-title-md text-on-surface mb-2">Samsung Galaxy S25 Ultra</h2>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">512GB</span>
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">12GB RAM</span>
-</div>
-</div>
-<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
-<span class="font-title-lg text-title-lg text-on-surface tabular-nums">PKR 459,999</span>
-<button class="add-to-bag px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" type="button">
-            Add
-          </button>
+<p class="font-title-lg text-title-lg text-primary font-bold tabular-nums pt-1">PKR 439,999</p>
 </div>
 </article>
-<!-- Card 3: Google Pixel 9 Pro XL -->
-<article class="product-card group bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-brand="Google" data-name="Google Pixel 9 Pro XL" data-newest="0" data-price="364999">
+<!-- Card 3 -->
+<article class="product-card group bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-3 md:p-4 shadow-[0_4px_20px_-2px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_-4px_rgba(15,23,42,0.09)] hover:border-outline-variant transition-all duration-300 flex flex-col" data-brand="Google" data-category="Google Flagships" data-name="Pixel 9 Pro XL">
+<div class="relative aspect-[4/5] w-full rounded-lg bg-surface-container-low overflow-hidden mb-3 flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High-resolution studio photograph of a Google Pixel 9 Pro XL in porcelain white, showcasing its signature polished aluminum camera bar against a pure white gallery backdrop with soft ambient shadows and a refined luxury mobile aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA8vICjQVTq6QOolHGuQm5vxVDJbhm22858LF8BsWVfhNULgtwSgvQPdibs5ldm4g3UkKw4eBnbOpWvbV8-HovQZpjEAYAE6hWNEE1sUVDLHYtbAUqCL33d0FP6_Wan_MTSnzmeuh4PWN12YcdeF-lWsA0yVyTDVM2bfH0BXklsHqr2kgTSKmO3DZOmkpo2EpZv_LCmi6e8xbwXt9ccbLOElO6kKGaGrrmED26Oe3Z"/>
+<span class="absolute top-2 left-2 bg-primary-fixed text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">PTA Approved</span>
+</div>
+<div class="flex flex-col flex-1 justify-between space-y-2">
 <div>
-<div class="relative bg-surface-container-low rounded-lg aspect-square overflow-hidden mb-4 flex items-center justify-center p-4">
-<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="Clean editorial product photograph of a Google Pixel 9 Pro XL in porcelain white finish, angled to showcase the signature polished aluminum camera visor. Set against a soft alabaster studio backdrop with high-key natural lighting. Minimalist luxury tech aesthetic with crisp shadows and refined proportions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiAjAz-JvWPHCtaQQ2reJbtRYkE4NXK99rOCnUq5v_B8mibmmnTvvEIsTxVtLUv-ezceA9g2Gn3jJBjJY7anrUTNqhF_cM9iKQh5W4Jq4loZ8rgDdTYhLmDeeMUCR1Q7P_d2_oOIo_PA3ZzycbtWaPuJdKgwi_h5w0s9_1xt8k9fdJ8vp44yEB2uxJgMRGG6bLIjMVlQKRMVptqvIbThw2gA82mPX7W2BWoMj-vywL"/>
-<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">Official Warranty</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Google</p>
+<h2 class="font-title-md text-title-md text-on-surface line-clamp-1">Pixel 9 Pro XL</h2>
+<span class="inline-block mt-1.5 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">256GB / 16GB RAM</span>
 </div>
-<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider mb-1">GOOGLE</p>
-<h2 class="font-title-md text-title-md text-on-surface mb-2">Google Pixel 9 Pro XL</h2>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">256GB</span>
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">16GB RAM</span>
-</div>
-</div>
-<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
-<span class="font-title-lg text-title-lg text-on-surface tabular-nums">PKR 364,999</span>
-<button class="add-to-bag px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" type="button">
-            Add
-          </button>
+<p class="font-title-lg text-title-lg text-primary font-bold tabular-nums pt-1">PKR 349,000</p>
 </div>
 </article>
-<!-- Card 4: iPhone 16 Pro -->
-<article class="product-card group bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-brand="Apple" data-name="iPhone 16 Pro" data-newest="1" data-price="449999">
+<!-- Card 4 -->
+<article class="product-card group bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-3 md:p-4 shadow-[0_4px_20px_-2px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_-4px_rgba(15,23,42,0.09)] hover:border-outline-variant transition-all duration-300 flex flex-col" data-brand="Apple" data-category="Apple Flagships" data-name="iPhone 16">
+<div class="relative aspect-[4/5] w-full rounded-lg bg-surface-container-low overflow-hidden mb-3 flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Clean editorial product photograph of an Apple iPhone 16 in ultramarine royal blue finish, centered on a soft alabaster surface with crisp studio highlights and subtle depth of field, matching a modern luxury white and royal blue aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAehSNv0j6JWLRtlZWsY1Vybs2UX_wRrGhZG7ZqEvB-iC32cbr_XciD93Q8k6Uhb7hG-Qi9rrzUMucFGBCEL1PTxWG_EbDoxQGO_4VJJr7-TJFij3YfVxZobHDIytPBTBtpxXmL7HUC-pykmLWttcS-22gIiSdUyw87F2sWaRYXD6xiV2Jg7EdZElNw7cAE6OjEaoxhgfOQwlc7vD20SyiTPpLOJ2N4I5KOwk4VdQqw"/>
+<span class="absolute top-2 left-2 bg-primary-fixed text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">New Arrival</span>
+</div>
+<div class="flex flex-col flex-1 justify-between space-y-2">
 <div>
-<div class="relative bg-surface-container-low rounded-lg aspect-square overflow-hidden mb-4 flex items-center justify-center p-4">
-<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist studio photograph of an iPhone 16 Pro in desert titanium finish, floating slightly above a pure white alabaster surface. Soft diffused lighting reveals the matte textured glass back and precision-machined camera lenses. Modern editorial luxury ecommerce style with clean white space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeoIdqnj4PnCLYu3E_IrgyF6H1ta8A6kuY4YGaMPBM8QIlGH4TatEb-3Ts9GNMCxmwl7hmE4FtoR7X2pQV7GVrR0r50WEF_PvAFO5A82ut4KD8wG9S52WDXjoPQ_2rWE4wsknWKuWfjGbSRx8ddWtiaRP6TWk4VQSM8CNUtSr5oSgvPimB0Yr3c3S45jMoqiw39-BpNZuVEuMILyXgEsP0Csc23PytEkSYcDljbb2_"/>
-<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">PTA Approved</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Apple</p>
+<h2 class="font-title-md text-title-md text-on-surface line-clamp-1">iPhone 16</h2>
+<span class="inline-block mt-1.5 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">128GB / 8GB RAM</span>
 </div>
-<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider mb-1">APPLE</p>
-<h2 class="font-title-md text-title-md text-on-surface mb-2">iPhone 16 Pro</h2>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">128GB</span>
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">8GB RAM</span>
-</div>
-</div>
-<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
-<span class="font-title-lg text-title-lg text-on-surface tabular-nums">PKR 449,999</span>
-<button class="add-to-bag px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" type="button">
-            Add
-          </button>
+<p class="font-title-lg text-title-lg text-primary font-bold tabular-nums pt-1">PKR 319,999</p>
 </div>
 </article>
-<!-- Card 5: Samsung Galaxy Z Fold6 -->
-<article class="product-card group bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-brand="Samsung" data-name="Samsung Galaxy Z Fold6" data-newest="0" data-price="549999">
+<!-- Card 5 -->
+<article class="product-card group bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-3 md:p-4 shadow-[0_4px_20px_-2px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_-4px_rgba(15,23,42,0.09)] hover:border-outline-variant transition-all duration-300 flex flex-col" data-brand="Samsung" data-category="Samsung Flagships" data-name="Galaxy Z Fold6">
+<div class="relative aspect-[4/5] w-full rounded-lg bg-surface-container-low overflow-hidden mb-3 flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Luxury studio photograph of a Samsung Galaxy Z Fold6 partially unfolded in deep navy blue, resting on a minimalist white slate surface with soft architectural shadows and crisp metallic hinge details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7WjIt5DMwSiV0Moqscgbzn-2eo5bsgWo0_1fT5O7PZwebYNnkyYdCixxuGRR46pjXJ6Tj4HySyjLmKhkkqCH6_QciZyMzWv3F3S7qmYnXD_rm7dROsY6PWAtZG1wDqaTNXXxeMR82jjvnDygDB7g-Y-06O0XhKPbvCdKJihtH1EWR4RA1QeTv45nv7gGrN1P9BixGcRVLZqiuTOyXwh8o9Vb8U83rd0yPs932rSp5"/>
+<span class="absolute top-2 left-2 bg-primary-fixed text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">Official Warranty</span>
+</div>
+<div class="flex flex-col flex-1 justify-between space-y-2">
 <div>
-<div class="relative bg-surface-container-low rounded-lg aspect-square overflow-hidden mb-4 flex items-center justify-center p-4">
-<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="Editorial studio photograph of a Samsung Galaxy Z Fold6 partially unfolded in crafted navy finish, displaying its expansive inner AMOLED screen on a clean alabaster pedestal. Crisp high-key lighting highlights the slim hinge and precision aluminum edges. Luxury minimalist tech photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBIEBlFSZPFBObq7hKNT-gB6U3ymrpH2rrK_qM1rtWKMp0iy3GUy7Kl1dJ0Myj-ng4Wn7pZUIUoiwsSbuh0SYpFamSy_xGIFsvhjdohB5ESxAgSR2doZ4eoa8vnOUIM-2Nt9loI-6Eo98B_7bIFuqf8GoPm9rsJ1mza8r3IQGlvhkeFXZ8VMkwkh1w05x4-ScV4MPZl_5UZNpsS0x130I_dxtnmMUxzwn-8vLQjSAy"/>
-<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">Official Warranty</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Samsung</p>
+<h2 class="font-title-md text-title-md text-on-surface line-clamp-1">Galaxy Z Fold6</h2>
+<span class="inline-block mt-1.5 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">512GB / 12GB RAM</span>
 </div>
-<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider mb-1">SAMSUNG</p>
-<h2 class="font-title-md text-title-md text-on-surface mb-2">Samsung Galaxy Z Fold6</h2>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">512GB</span>
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">12GB RAM</span>
-</div>
-</div>
-<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
-<span class="font-title-lg text-title-lg text-on-surface tabular-nums">PKR 549,999</span>
-<button class="add-to-bag px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" type="button">
-            Add
-          </button>
+<p class="font-title-lg text-title-lg text-primary font-bold tabular-nums pt-1">PKR 549,999</p>
 </div>
 </article>
-<!-- Card 6: Google Pixel 9 Pro -->
-<article class="product-card group bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-brand="Google" data-name="Google Pixel 9 Pro" data-newest="0" data-price="319999">
+<!-- Card 6 -->
+<article class="product-card group bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-3 md:p-4 shadow-[0_4px_20px_-2px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_-4px_rgba(15,23,42,0.09)] hover:border-outline-variant transition-all duration-300 flex flex-col" data-brand="Google" data-category="Google" data-name="Pixel 9">
+<div class="relative aspect-[4/5] w-full rounded-lg bg-surface-container-low overflow-hidden mb-3 flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist product photography of a Google Pixel 9 in obsidian black with matte glass finish, positioned upright on a bright white gallery surface with soft diffused lighting and clean editorial composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqmfbFhDtCx1tK8VJiErPaeatHp137O2QUfOSi4ThCt4JCRhRHH8iJUM02bz6z8zmm_Toa6nel-mPIdA-fRo9idwoyDwVg6bsgPXguDnXlQ3_At4C0BRoiFlnmaCIicySVRiYA254xqguuL1sK0litr-mlwTI1En3-vNo2gbcKi5Bd3DE2Yqk4bwdBtgX6rWU-v3GRr3tadR9Fc03GjMqHOjxtCwMKyecogib9BOX_"/>
+<span class="absolute top-2 left-2 bg-primary-fixed text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">PTA Approved</span>
+</div>
+<div class="flex flex-col flex-1 justify-between space-y-2">
 <div>
-<div class="relative bg-surface-container-low rounded-lg aspect-square overflow-hidden mb-4 flex items-center justify-center p-4">
-<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="Studio product photograph of a Google Pixel 9 Pro in obsidian black finish, positioned upright on a bright alabaster surface. Soft gallery lighting accentuates the matte glass back and sleek metallic camera bar. Minimalist luxury smartphone presentation with clean white space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_iUcYyW10IbOSagkM4iWGilxXGPXcMYuNgByazCu-YcYbHwGug9kQ0HEYJ83nDWb0qfdLWOdyVtEnB-rzS3YRm7EF76XrxPl0tHTGhCtyV7-Yx2dfsrmpFZCKFTZiQDP5hQ1UYRzyF7XpowNVc9cphS7vQZ3H6YV-xHln18fzILan-V2yZP0QHWKPhmGcb8fSqDRRRZtOirVs-1Y5cwKwvSZQn_HCcbOcuJ_fFClb"/>
-<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">PTA Approved</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Google</p>
+<h2 class="font-title-md text-title-md text-on-surface line-clamp-1">Pixel 9</h2>
+<span class="inline-block mt-1.5 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">128GB / 12GB RAM</span>
 </div>
-<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider mb-1">GOOGLE</p>
-<h2 class="font-title-md text-title-md text-on-surface mb-2">Google Pixel 9 Pro</h2>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">128GB</span>
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">16GB RAM</span>
-</div>
-</div>
-<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
-<span class="font-title-lg text-title-lg text-on-surface tabular-nums">PKR 319,999</span>
-<button class="add-to-bag px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" type="button">
-            Add
-          </button>
+<p class="font-title-lg text-title-lg text-primary font-bold tabular-nums pt-1">PKR 249,000</p>
 </div>
 </article>
-<!-- Card 7: iPhone 16 Plus -->
-<article class="product-card group bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-brand="Apple" data-name="iPhone 16 Plus" data-newest="1" data-price="354999">
+<!-- Card 7 -->
+<article class="product-card group bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-3 md:p-4 shadow-[0_4px_20px_-2px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_-4px_rgba(15,23,42,0.09)] hover:border-outline-variant transition-all duration-300 flex flex-col" data-brand="Apple" data-category="Apple Accessories" data-name="AirPods Pro 2">
+<div class="relative aspect-[4/5] w-full rounded-lg bg-surface-container-low overflow-hidden mb-3 flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Studio product shot of Apple AirPods Pro 2nd Generation with USB-C MagSafe charging case open, showcasing glossy white wireless earbuds against a pure alabaster background with soft luxury shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHypfUUBhFwHCuOQ4CbfiJsmueE-RJmla56nKTcwmTQHP5QUYP7tr5fpfgVCuWwAw6_VUa4beJyBwcDE0Gz8SsKECA-RamPdAM_3sy2MFJNpCpVWWnLM5hEYZkcb7icZ27dAEufTwIDOGc5LmNC6fJy3Mfrby-P4l5L2j0xMqOy1Kyb_3oJpE3EWf4HlObo-yeTVFaUJMCAmTOl6OgAdTdkg9MpP92oNrB3ynVaAXi"/>
+<span class="absolute top-2 left-2 bg-primary-fixed text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">Official Warranty</span>
+</div>
+<div class="flex flex-col flex-1 justify-between space-y-2">
 <div>
-<div class="relative bg-surface-container-low rounded-lg aspect-square overflow-hidden mb-4 flex items-center justify-center p-4">
-<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="Clean studio product photograph of an iPhone 16 Plus in ultramarine royal blue finish, standing on a minimalist white alabaster plinth. High-key diffused lighting highlights the color-infused glass back and vertical dual-camera system. Crisp luxury ecommerce aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX35y60qD-P_QJIt_M-H8dpExYVnBk7KWejzUDFYnEDYXoGsi_I04_tQFnXL76wvm-1a83sigYSmGZOhHqCvaCOvd9tuq1uejh09_zPNDENucWA5CbNe0Tgv4BuwciI5wT11MMj5oaMlIxuYtmfOgdTXiZxL8G4wfi_9M8NzyOGTVMYtYMZ_MiAByT0FE4Rh4umFYV0TesAK2T58Npqbgq6T7wMddxh_bB2fBrFp0Q"/>
-<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">New Arrival</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Apple</p>
+<h2 class="font-title-md text-title-md text-on-surface line-clamp-1">AirPods Pro 2 (USB-C)</h2>
+<span class="inline-block mt-1.5 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">MagSafe / ANC</span>
 </div>
-<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider mb-1">APPLE</p>
-<h2 class="font-title-md text-title-md text-on-surface mb-2">iPhone 16 Plus</h2>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">128GB</span>
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">8GB RAM</span>
-</div>
-</div>
-<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
-<span class="font-title-lg text-title-lg text-on-surface tabular-nums">PKR 354,999</span>
-<button class="add-to-bag px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" type="button">
-            Add
-          </button>
+<p class="font-title-lg text-title-lg text-primary font-bold tabular-nums pt-1">PKR 68,500</p>
 </div>
 </article>
-<!-- Card 8: Samsung Galaxy S25 -->
-<article class="product-card group bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-brand="Samsung" data-name="Samsung Galaxy S25" data-newest="1" data-price="289999">
+<!-- Card 8 -->
+<article class="product-card group bg-surface-container-lowest rounded-xl border border-outline-variant/60 p-3 md:p-4 shadow-[0_4px_20px_-2px_rgba(15,23,42,0.05)] hover:shadow-[0_12px_28px_-4px_rgba(15,23,42,0.09)] hover:border-outline-variant transition-all duration-300 flex flex-col" data-brand="Samsung" data-category="Samsung Accessories" data-name="Galaxy Watch Ultra">
+<div class="relative aspect-[4/5] w-full rounded-lg bg-surface-container-low overflow-hidden mb-3 flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Editorial studio photograph of a Samsung Galaxy Watch Ultra in titanium gray with a sleek dark sport band, isolated on a clean alabaster white background with crisp metallic reflections and luxury lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfJfZcGh4y4JuJVmF-_Y9rG27sA8jiCpv7XpeJWVMd85jbqMRBVJRrHvkS4hSt68Omc8pnUkOsbKo0WR7909fCG65ysG6dvGl-RV0iUqLS5h4dFuKm1AqMJoafiMPEMu5AYvZX62KNUpgXnBBOiB_Pzc3F0Atp3Ixri4cBoNhHMhsYc2bwDaHYlpy8wFwfoIi4MyPgD7BZBjEbDl2Z2fbLa3RbWPNUTw_WCHNGkIiU"/>
+<span class="absolute top-2 left-2 bg-primary-fixed text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">New Arrival</span>
+</div>
+<div class="flex flex-col flex-1 justify-between space-y-2">
 <div>
-<div class="relative bg-surface-container-low rounded-lg aspect-square overflow-hidden mb-4 flex items-center justify-center p-4">
-<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist studio photograph of a Samsung Galaxy S25 in icy blue aluminum finish, angled cleanly on a pure alabaster surface. Bright editorial lighting emphasizes the compact flagship form factor and triple-lens rear camera. Modern luxury smartphone showcase." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9qImiKlLk8E3ZQu0omcYc42ArbJoqoAPK2CzM8l3fTFNi4ESYDPeojd_C7iI3Yo1WW5E2PDKiO94MtoZkAKxd7BSGh8IN3dCoZbK8PZ6ybWFbGtq1l0ZDNNImhS-DujBm85uaGxz8b2baEjn2H9YKV1GCkIcoqvxXAM6_L4QzBnsu5DFE1xrh7S5_RDoF5QdNMlgFg-2b8IIUglrSnsUZfZzK29o9GQtA1f-TUqbT"/>
-<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">Official Warranty</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Samsung</p>
+<h2 class="font-title-md text-title-md text-on-surface line-clamp-1">Galaxy Watch Ultra</h2>
+<span class="inline-block mt-1.5 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">47mm / Titanium</span>
 </div>
-<p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider mb-1">SAMSUNG</p>
-<h2 class="font-title-md text-title-md text-on-surface mb-2">Samsung Galaxy S25</h2>
-<div class="flex flex-wrap gap-1.5 mb-4">
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">256GB</span>
-<span class="px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm">12GB RAM</span>
-</div>
-</div>
-<div class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
-<span class="font-title-lg text-title-lg text-on-surface tabular-nums">PKR 289,999</span>
-<button class="add-to-bag px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" type="button">
-            Add
-          </button>
+<p class="font-title-lg text-title-lg text-primary font-bold tabular-nums pt-1">PKR 164,999</p>
 </div>
 </article>
 </section>
-<!-- Empty State -->
-<div class="hidden text-center py-16 bg-surface-container-lowest border border-outline-variant rounded-xl mt-6" id="empty-state">
-<span class="material-symbols-outlined text-on-surface-variant mb-3" data-icon="smartphone">smartphone</span>
-<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">No matching devices found</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-4">Try adjusting your search query or brand filter.</p>
-<button class="px-6 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors" id="reset-filters" type="button">
-        Reset Filters
-      </button>
-</div>
 </main>
-<!-- Footer -->
-<footer class="relative z-10 w-full bottom bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
-<div class="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto px-8 py-12 gap-6">
-<div class="flex flex-col items-center md:items-start gap-2">
-<span class="font-headline-sm text-headline-sm text-primary dark:text-inverse-primary font-bold">VERANIYA</span>
-<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant">© 2025 VERANIYA MOBILE STORE. All rights reserved.</p>
-</div>
-<nav aria-label="Footer Navigation" class="flex flex-wrap justify-center items-center gap-6">
-<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#">PTA Compliance</a>
-<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#">Official Warranty</a>
-<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#">Shipping &amp; Returns</a>
-<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#">Privacy Policy</a>
-<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 active:opacity-80" href="#">Terms of Service</a>
+<!-- BottomNavBar (Mobile Only) -->
+<nav aria-label="Bottom Navigation" class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container-lowest/95 dark:bg-inverse-surface/95 backdrop-blur-md shadow-[0_-4px_20px_-2px_rgba(15,23,42,0.06)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1 hover:bg-surface-container-low dark:hover:bg-surface-container-high hover:text-primary dark:hover:text-inverse-primary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-primary-fixed dark:bg-primary-container text-primary dark:text-on-primary-container rounded-full px-3 py-1 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-label-sm text-label-sm mt-0.5">Catalogue</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1 hover:bg-surface-container-low dark:hover:bg-surface-container-high hover:text-primary dark:hover:text-inverse-primary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-label-sm text-label-sm mt-0.5">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1 hover:bg-surface-container-low dark:hover:bg-surface-container-high hover:text-primary dark:hover:text-inverse-primary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-sm text-label-sm mt-0.5">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-3 py-1 hover:bg-surface-container-low dark:hover:bg-surface-container-high hover:text-primary dark:hover:text-inverse-primary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="font-label-sm text-label-sm mt-0.5">Support</span>
+</a>
 </nav>
-</div>
-</footer>
 <script>
     (function () {
+      const pills = document.querySelectorAll('.category-pill');
+      const cards = document.querySelectorAll('.product-card');
       const searchInput = document.getElementById('catalogue-search');
-      const brandPills = document.querySelectorAll('.brand-pill');
-      const sortSelect = document.getElementById('sort-select');
-      const productGrid = document.getElementById('product-grid');
-      const cards = Array.from(document.querySelectorAll('.product-card'));
       const resultsCount = document.getElementById('results-count');
-      const emptyState = document.getElementById('empty-state');
-      const resetBtn = document.getElementById('reset-filters');
-      const bagCountEl = document.getElementById('bag-count');
+      let activeCategory = 'All';
 
-      let activeBrand = 'All';
-      let bagCount = 2;
+      function filterProducts() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        let visible = 0;
 
-      function updateCatalogue() {
-        const query = searchInput.value.trim().toLowerCase();
-        const sortBy = sortSelect.value;
+        cards.forEach((card) => {
+          const categories = (card.dataset.category || '').toLowerCase();
+          const name = (card.dataset.name || '').toLowerCase();
+          const brand = (card.dataset.brand || '').toLowerCase();
 
-        let visibleCards = cards.filter(card => {
-          const brand = card.dataset.brand;
-          const name = card.dataset.name.toLowerCase();
-          const matchesBrand = activeBrand === 'All' || brand === activeBrand;
-          const matchesQuery = name.includes(query) || brand.toLowerCase().includes(query);
-          return matchesBrand && matchesQuery;
+          const matchesCategory = activeCategory === 'All' || categories.includes(activeCategory.toLowerCase());
+          const matchesQuery = !query || name.includes(query) || brand.includes(query);
+
+          if (matchesCategory && matchesQuery) {
+            card.classList.remove('hidden');
+            visible++;
+          } else {
+            card.classList.add('hidden');
+          }
         });
 
-        visibleCards.sort((a, b) => {
-          const priceA = parseInt(a.dataset.price, 10);
-          const priceB = parseInt(b.dataset.price, 10);
-          const newestA = parseInt(a.dataset.newest, 10);
-          const newestB = parseInt(b.dataset.newest, 10);
-
-          if (sortBy === 'price-asc') return priceA - priceB;
-          if (sortBy === 'price-desc') return priceB - priceA;
-          if (sortBy === 'newest') return newestB - newestA;
-          return 0;
-        });
-
-        cards.forEach(card => card.classList.add('hidden'));
-        visibleCards.forEach(card => {
-          card.classList.remove('hidden');
-          productGrid.appendChild(card);
-        });
-
-        resultsCount.textContent = visibleCards.length;
-        if (visibleCards.length === 0) {
-          emptyState.classList.remove('hidden');
-        } else {
-          emptyState.classList.add('hidden');
-        }
+        resultsCount.textContent = `Showing ${visible} curated ${visible === 1 ? 'device' : 'devices'}`;
       }
 
-      brandPills.forEach(pill => {
+      pills.forEach((pill) => {
         pill.addEventListener('click', () => {
-          activeBrand = pill.dataset.brand;
-          brandPills.forEach(p => {
-            p.classList.remove('bg-primary-container', 'text-on-primary');
-            p.classList.add('bg-surface-container-low', 'text-on-surface', 'border', 'border-outline-variant');
+          activeCategory = pill.dataset.category;
+
+          pills.forEach((p) => {
+            p.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+            p.classList.add('bg-surface-container-lowest', 'text-on-surface', 'border', 'border-outline-variant');
           });
-          pill.classList.remove('bg-surface-container-low', 'text-on-surface', 'border', 'border-outline-variant');
-          pill.classList.add('bg-primary-container', 'text-on-primary');
-          updateCatalogue();
+
+          pill.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'border', 'border-outline-variant');
+          pill.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+
+          filterProducts();
         });
       });
 
-      searchInput.addEventListener('input', updateCatalogue);
-      sortSelect.addEventListener('change', updateCatalogue);
-
-      resetBtn.addEventListener('click', () => {
-        searchInput.value = '';
-        sortSelect.value = 'featured';
-        brandPills[0].click();
-      });
-
-      document.querySelectorAll('.add-to-bag').forEach(btn => {
-        btn.addEventListener('click', () => {
-          bagCount += 1;
-          bagCountEl.textContent = bagCount;
-          const originalText = btn.textContent;
-          btn.textContent = 'Added';
-          setTimeout(() => {
-            btn.textContent = originalText;
-          }, 900);
-        });
-      });
+      searchInput.addEventListener('input', filterProducts);
     })();
   </script>
 </body></html>
